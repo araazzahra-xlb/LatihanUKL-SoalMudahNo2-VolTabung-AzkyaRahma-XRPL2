@@ -1,4 +1,4 @@
-# LatihanUKL-SoalMudahNo2-VolTabung-AzkyaRahma-XRPL2
+# LatihanUKL-SoalSedangNo2-VolTabung-AzkyaRahma-XRPL2
 Program menghitung volume tabung menggunakan fungsi hitungVolumeTabung(r, t). User memasukkan jari-jari dan tinggi, hasil volume ditampilkan dengan 2 angka di belakang koma.
 
 
